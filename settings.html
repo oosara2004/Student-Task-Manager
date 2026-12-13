@@ -1,0 +1,471 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Taskly | Settings</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="settings.css">
+</head>
+
+<body class="settings-page">
+
+    <div class="settings-layout">
+
+        <!-- Sidebar -->
+        <aside class="settings-sidebar">
+
+            <a href="index.html" class="settings-logo">
+                <span class="settings-logo-icon">T</span>
+                taskly<span>.</span>
+            </a>
+
+            <div class="settings-menu">
+
+                <p class="settings-menu-label">MENU</p>
+
+                <a href="dashboard.html" class="settings-nav-link">
+                    <span>▦</span>
+                    Dashboard
+                </a>
+
+                <a href="tasks.html" class="settings-nav-link">
+                    <span>☷</span>
+                    My Tasks
+                </a>
+
+                <a href="calendar.html" class="settings-nav-link">
+                    <span>▣</span>
+                    Calendar
+                </a>
+
+            </div>
+
+            <div class="settings-sidebar-bottom">
+
+                <p class="settings-menu-label">PREFERENCES</p>
+
+                <a href="settings.html" class="settings-nav-link settings-active">
+                    <span>⚙</span>
+                    Settings
+                </a>
+
+                <a href="login.html" class="settings-nav-link">
+                    <span>↪</span>
+                    Log Out
+                </a>
+
+                <div class="settings-sidebar-profile">
+                    <div class="settings-avatar">S</div>
+
+                    <div>
+                        <strong>Student Name</strong>
+                        <p>University Student</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </aside>
+
+
+        <!-- Main Content -->
+        <main class="settings-main">
+
+            <!-- Page Header -->
+            <header class="settings-header">
+
+                <div>
+                    <p class="settings-eyebrow">ACCOUNT & PREFERENCES</p>
+                    <h1>Settings</h1>
+
+                    <p class="settings-header-description">
+                        Manage your account and customize your Taskly experience.
+                    </p>
+                </div>
+
+                <a href="dashboard.html" class="back-dashboard">
+                    ← Back to Dashboard
+                </a>
+
+            </header>
+
+
+            <!-- Settings Content -->
+            <div class="settings-content">
+
+
+                <!-- Profile Settings -->
+                <section class="settings-card">
+
+                    <div class="settings-card-heading">
+
+                        <div class="settings-heading-icon purple-setting-icon">
+                            ♙
+                        </div>
+
+                        <div>
+                            <h2>Profile Information</h2>
+                            <p>Update your personal account information.</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="profile-edit-section">
+
+                        <div class="large-avatar">S</div>
+
+                        <div>
+                            <h3>Student Name</h3>
+                            <p>University Student</p>
+                            <span class="profile-note">Personal account</span>
+                        </div>
+
+                    </div>
+
+
+                    <div class="settings-form-grid">
+
+                        <div class="settings-field">
+                            <label for="full-name">Full Name</label>
+                            <input
+                                type="text"
+                                id="full-name"
+                                value="Student Name"
+                                placeholder="Enter your full name"
+                            >
+                        </div>
+
+
+                        <div class="settings-field">
+                            <label for="email">Email Address</label>
+                            <input
+                                type="email"
+                                id="email"
+                                value="student@example.com"
+                                placeholder="Enter your email"
+                            >
+                        </div>
+
+
+                        <div class="settings-field">
+                            <label for="university">University</label>
+                            <input
+                                type="text"
+                                id="university"
+                                placeholder="Your university"
+                            >
+                        </div>
+
+
+                        <div class="settings-field">
+                            <label for="major">Major</label>
+                            <input
+                                type="text"
+                                id="major"
+                                placeholder="Your academic major"
+                            >
+                        </div>
+
+                    </div>
+
+                    <div class="settings-card-footer">
+                        <button type="button" class="save-button">
+                            Save Changes
+                        </button>
+                    </div>
+
+                </section>
+
+
+                <!-- Account Preferences -->
+                <section class="settings-card">
+
+                    <div class="settings-card-heading">
+
+                        <div class="settings-heading-icon orange-setting-icon">
+                            ◷
+                        </div>
+
+                        <div>
+                            <h2>Account Preferences</h2>
+                            <p>Customize your regional and language preferences.</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="settings-form-grid">
+
+                        <div class="settings-field">
+                            <label for="language">Language</label>
+
+                            <select id="language">
+                                <option value="en" selected>English</option>
+                                <option value="ar">Arabic</option>
+                            </select>
+                        </div>
+
+
+                        <div class="settings-field">
+                            <label for="timezone">Time Zone</label>
+
+                            <select id="timezone">
+                                <option value="riyadh" selected>
+                                    Riyadh (GMT +3)
+                                </option>
+
+                                <option value="utc">
+                                    UTC (GMT +0)
+                                </option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Notifications -->
+                <section class="settings-card">
+
+                    <div class="settings-card-heading">
+
+                        <div class="settings-heading-icon green-setting-icon">
+                            ♧
+                        </div>
+
+                        <div>
+                            <h2>Notifications</h2>
+                            <p>Choose which notifications you want to receive.</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="setting-option">
+
+                        <div>
+                            <h3>Task Reminders</h3>
+                            <p>Receive reminders about your upcoming tasks.</p>
+                        </div>
+
+                        <label class="toggle-switch">
+                            <input type="checkbox" checked>
+                            <span class="toggle-slider"></span>
+                        </label>
+
+                    </div>
+
+
+                    <div class="setting-option">
+
+                        <div>
+                            <h3>Deadline Alerts</h3>
+                            <p>Get notified when a task deadline is approaching.</p>
+                        </div>
+
+                        <label class="toggle-switch">
+                            <input type="checkbox" checked>
+                            <span class="toggle-slider"></span>
+                        </label>
+
+                    </div>
+
+
+                    <div class="setting-option">
+
+                        <div>
+                            <h3>Task Completion Updates</h3>
+                            <p>Receive updates when tasks are marked as completed.</p>
+                        </div>
+
+                        <label class="toggle-switch">
+                            <input type="checkbox">
+                            <span class="toggle-slider"></span>
+                        </label>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Appearance -->
+                <section class="settings-card">
+
+                    <div class="settings-card-heading">
+
+                        <div class="settings-heading-icon pink-setting-icon">
+                            ◐
+                        </div>
+
+                        <div>
+                            <h2>Appearance</h2>
+                            <p>Choose how Taskly looks on your device.</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="appearance-options">
+
+                        <label class="appearance-choice selected">
+                            <input type="radio" name="theme" value="light" checked>
+
+                            <div class="theme-preview light-preview">
+                                <div class="theme-preview-sidebar"></div>
+                                <div class="theme-preview-content">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+                            </div>
+
+                            <div class="appearance-label">
+                                <strong>Light Mode</strong>
+                                <span>Clean and bright</span>
+                            </div>
+
+                        </label>
+
+
+                        <label class="appearance-choice">
+                            <input type="radio" name="theme" value="dark">
+
+                            <div class="theme-preview dark-preview">
+                                <div class="theme-preview-sidebar"></div>
+                                <div class="theme-preview-content">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </div>
+                            </div>
+
+                            <div class="appearance-label">
+                                <strong>Dark Mode</strong>
+                                <span>Easy on the eyes</span>
+                            </div>
+
+                        </label>
+
+                    </div>
+
+                </section>
+
+
+                <!-- Security -->
+                <section class="settings-card">
+
+                    <div class="settings-card-heading">
+
+                        <div class="settings-heading-icon purple-setting-icon">
+                            ♧
+                        </div>
+
+                        <div>
+                            <h2>Security</h2>
+                            <p>Keep your account secure and protected.</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="settings-field security-field">
+                        <label for="current-password">Current Password</label>
+
+                        <input
+                            type="password"
+                            id="current-password"
+                            placeholder="Enter current password"
+                        >
+                    </div>
+
+
+                    <div class="settings-field security-field">
+                        <label for="new-password">New Password</label>
+
+                        <input
+                            type="password"
+                            id="new-password"
+                            placeholder="Enter new password"
+                        >
+                    </div>
+
+
+                    <div class="settings-field security-field">
+                        <label for="confirm-password">Confirm New Password</label>
+
+                        <input
+                            type="password"
+                            id="confirm-password"
+                            placeholder="Confirm new password"
+                        >
+                    </div>
+
+
+                    <div class="settings-card-footer">
+                        <button type="button" class="save-button">
+                            Update Password
+                        </button>
+                    </div>
+
+                </section>
+
+
+                <!-- Danger Zone -->
+                <section class="settings-card danger-card">
+
+                    <div class="settings-card-heading">
+
+                        <div class="settings-heading-icon red-setting-icon">
+                            !
+                        </div>
+
+                        <div>
+                            <h2>Account Actions</h2>
+                            <p>Manage your account access.</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="danger-option">
+
+                        <div>
+                            <h3>Log Out</h3>
+                            <p>Sign out of your Taskly account.</p>
+                        </div>
+
+                        <a href="login.html" class="logout-button">
+                            Log Out
+                        </a>
+
+                    </div>
+
+                </section>
+
+
+            </div>
+
+
+            <!-- Footer -->
+            <footer class="settings-footer">
+                <p>© 2026 Taskly. Made for students, by students.</p>
+                <p>Stay organized. Stay productive.</p>
+            </footer>
+
+        </main>
+
+    </div>
+<script src="theme.js"></script>
+</body>
+</html>

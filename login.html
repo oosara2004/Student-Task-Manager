@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Taskly | Login</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="auth-page">
+
+    <main class="auth-container">
+
+        <!-- Left Welcome Section -->
+        <section class="auth-welcome">
+
+            <a href="index.html" class="auth-logo">
+                <div class="logo-icon">T</div>
+                <h2>taskly<span>.</span></h2>
+            </a>
+
+            <div class="welcome-content">
+
+                <div class="welcome-decoration">
+                    <span class="decoration-circle"></span>
+                </div>
+
+                <p class="welcome-tag">YOUR STUDENT LIFE, ORGANIZED</p>
+
+                <h1>
+                    Stay focused.<br>
+                    Get things done.
+                </h1>
+
+                <p class="welcome-description">
+                    Organize your assignments, manage your deadlines,
+                    and make every study day count.
+                </p>
+
+                <div class="welcome-features">
+
+                    <div class="welcome-feature">
+                        <span>✓</span>
+                        Manage your daily tasks
+                    </div>
+
+                    <div class="welcome-feature">
+                        <span>✓</span>
+                        Never miss a deadline
+                    </div>
+
+                    <div class="welcome-feature">
+                        <span>✓</span>
+                        Track your progress
+                    </div>
+
+                </div>
+
+            </div>
+
+            <p class="welcome-footer">
+                Made for students, by students.
+            </p>
+
+        </section>
+
+
+        <!-- Right Login Section -->
+        <section class="auth-form-section">
+
+            <div class="auth-form-wrapper">
+
+                <div class="auth-mobile-logo">
+                    <div class="logo-icon">T</div>
+                    <h2>taskly<span>.</span></h2>
+                </div>
+
+                <div class="auth-heading">
+
+                    <p class="auth-small-title">WELCOME BACK</p>
+
+                    <h2>Sign in to Taskly</h2>
+
+                    <p>
+                        Enter your details to access your account.
+                    </p>
+
+                </div>
+
+
+                <form class="auth-form">
+
+                    <!-- Email -->
+                    <div class="form-group">
+
+                        <label for="email">Email Address</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="student@example.com"
+                            autocomplete="email"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- Password -->
+                    <div class="form-group">
+
+                        <label for="password">Password</label>
+
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Enter your password"
+                            autocomplete="current-password"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- Remember Me -->
+                    <div class="form-options">
+
+                        <label class="remember-label">
+                            <input type="checkbox" name="remember">
+                            <span>Remember me</span>
+                        </label>
+
+                        <a href="#" class="forgot-link">
+                            Forgot Password?
+                        </a>
+
+                    </div>
+
+
+                    <!-- Login Button -->
+                    <button type="submit" class="auth-submit">
+                        Sign In
+                        <span>→</span>
+                    </button>
+
+                </form>
+
+
+                <!-- Register Link -->
+                <div class="auth-switch">
+                    Don't have an account?
+                    <a href="register.html">Create an account</a>
+                </div>
+
+
+                <!-- Terms -->
+                <p class="auth-terms">
+                    By continuing, you agree to our
+                    <a href="#">Terms of Service</a>
+                    and
+                    <a href="#">Privacy Policy</a>.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

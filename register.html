@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Taskly | Create Account</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="auth-page">
+
+    <main class="auth-container">
+
+        <!-- Left Welcome Section -->
+        <section class="auth-welcome">
+
+            <a href="index.html" class="auth-logo">
+                <div class="logo-icon">T</div>
+                <h2>taskly<span>.</span></h2>
+            </a>
+
+            <div class="welcome-content">
+
+                <div class="welcome-decoration">
+                    <span class="decoration-circle"></span>
+                </div>
+
+                <p class="welcome-tag">START YOUR PRODUCTIVE JOURNEY</p>
+
+                <h1>
+                    Make every<br>
+                    day count.
+                </h1>
+
+                <p class="welcome-description">
+                    Take control of your university life.
+                    Keep your assignments organized and
+                    stay on top of every deadline.
+                </p>
+
+                <div class="welcome-features">
+
+                    <div class="welcome-feature">
+                        <span>✓</span>
+                        Organize your assignments
+                    </div>
+
+                    <div class="welcome-feature">
+                        <span>✓</span>
+                        Manage your deadlines
+                    </div>
+
+                    <div class="welcome-feature">
+                        <span>✓</span>
+                        Achieve your study goals
+                    </div>
+
+                </div>
+
+            </div>
+
+            <p class="welcome-footer">
+                Made for students, by students.
+            </p>
+
+        </section>
+
+
+        <!-- Right Register Section -->
+        <section class="auth-form-section">
+
+            <div class="auth-form-wrapper">
+
+                <div class="auth-mobile-logo">
+                    <div class="logo-icon">T</div>
+                    <h2>taskly<span>.</span></h2>
+                </div>
+
+
+                <!-- Register Heading -->
+                <div class="auth-heading">
+
+                    <p class="auth-small-title">GET STARTED</p>
+
+                    <h2>Create your account</h2>
+
+                    <p>
+                        Join Taskly and start organizing your university life.
+                    </p>
+
+                </div>
+
+
+                <!-- Register Form -->
+                <form class="auth-form">
+
+                    <!-- Full Name -->
+                    <div class="form-group">
+
+                        <label for="fullName">Full Name</label>
+
+                        <input
+                            type="text"
+                            id="fullName"
+                            name="fullName"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- Email -->
+                    <div class="form-group">
+
+                        <label for="email">University Email</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="student@university.edu"
+                            autocomplete="email"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- Password -->
+                    <div class="form-group">
+
+                        <label for="password">Password</label>
+
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Create a password"
+                            autocomplete="new-password"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- Confirm Password -->
+                    <div class="form-group">
+
+                        <label for="confirmPassword">Confirm Password</label>
+
+                        <input
+                            type="password"
+                            id="confirmPassword"
+                            name="confirmPassword"
+                            placeholder="Re-enter your password"
+                            autocomplete="new-password"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- Terms and Conditions -->
+                    <label class="remember-label register-terms">
+                        <input type="checkbox" name="terms" required>
+
+                        <span>
+                            I agree to the
+                            <a href="#">Terms of Service</a>
+                            and
+                            <a href="#">Privacy Policy</a>.
+                        </span>
+                    </label>
+
+
+                    <!-- Create Account Button -->
+                    <button type="submit" class="auth-submit">
+                        Create Account
+                        <span>→</span>
+                    </button>
+
+                </form>
+
+
+                <!-- Login Link -->
+                <div class="auth-switch">
+                    Already have an account?
+                    <a href="login.html">Sign in</a>
+                </div>
+
+
+            </div>
+
+        </section>
+
+    </main>
+<script src="theme.js"></script>
+</body>
+</html>
