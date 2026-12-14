@@ -1691,3 +1691,179 @@ body,
         color 0.2s ease,
         border-color 0.2s ease;
 }
+
+
+/* ========================================
+   TASKLY CHATBOT
+======================================== */
+
+.left-column {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 0;
+}
+
+.chatbot-card {
+    padding: 22px;
+}
+
+.chatbot-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--border);
+}
+
+.chatbot-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    background: #EEEAFE;
+    color: #7462E8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+}
+
+.chatbot-header h2 {
+    font-size: 15px;
+    margin-bottom: 4px;
+}
+
+.chatbot-header p {
+    font-size: 11px;
+    color: var(--text-light);
+}
+
+.chatbot-status {
+    margin-left: auto;
+    font-size: 10px;
+    color: #2EAD8A;
+    background: #E5F7F0;
+    padding: 5px 9px;
+    border-radius: 20px;
+}
+
+.chatbot-messages {
+    height: 170px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 16px 0;
+}
+
+.bot-message,
+.user-message {
+    max-width: 85%;
+    padding: 11px 14px;
+    border-radius: 12px;
+    font-size: 12px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.bot-message {
+    align-self: flex-start;
+    background: #F2F0FC;
+    color: var(--text-dark);
+    border-bottom-left-radius: 3px;
+}
+
+.user-message {
+    align-self: flex-end;
+    background: var(--primary);
+    color: white;
+    border-bottom-right-radius: 3px;
+}
+
+.chatbot-input-area {
+    display: flex;
+    gap: 10px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+}
+
+.chatbot-input-area input {
+    flex: 1;
+    min-width: 0;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px;
+    outline: none;
+    background: var(--white);
+    color: var(--text-dark);
+    font-family: inherit;
+    font-size: 11px;
+}
+
+.chatbot-input-area input:focus {
+    border-color: var(--primary);
+}
+
+.chatbot-input-area button {
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 10px;
+    background: var(--primary);
+    color: white;
+    cursor: pointer;
+    font-size: 17px;
+}
+
+.chatbot-input-area button:hover {
+    opacity: 0.85;
+}
+
+@media (max-width: 768px) {
+    .chatbot-messages {
+        height: 150px;
+    }
+}
+
+
+/* Fix chatbot text visibility in dark mode */
+:root.dark-mode .bot-message {
+    background-color: #F2F0FC;
+    color: #242538;
+}
+
+
+
+/* ========================================
+   AUTHENTICATION FEEDBACK MESSAGES
+======================================== */
+
+.auth-message {
+    display: none;
+    width: 100%;
+    padding: 11px 13px;
+    margin-top: -8px;
+    border-radius: 9px;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.auth-message.error {
+    display: block;
+    background-color: var(--red-light);
+    color: var(--red);
+    border: 1px solid rgba(230, 107, 114, 0.2);
+}
+
+.auth-message.success {
+    display: block;
+    background-color: var(--green-light);
+    color: var(--green);
+    border: 1px solid rgba(56, 169, 130, 0.2);
+}
+
+.auth-submit:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+    transform: none;
+}

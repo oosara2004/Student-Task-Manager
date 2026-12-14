@@ -10,63 +10,90 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body class="auth-page">
+<body class="auth-page" id="login-page">
 
-    <main class="auth-container">
+    <main class="auth-container" id="login-container">
 
         <!-- Left Welcome Section -->
-        <section class="auth-welcome">
+        <section class="auth-welcome" id="login-welcome-section">
 
-            <a href="index.html" class="auth-logo">
-                <div class="logo-icon">T</div>
-                <h2>taskly<span>.</span></h2>
+            <a href="index.html" class="auth-logo" id="loginLogo">
+
+                <div class="logo-icon" id="login-logo-icon">T</div>
+
+                <h2 id="login-logo-title">
+                    taskly<span id="login-logo-dot">.</span>
+                </h2>
+
             </a>
 
-            <div class="welcome-content">
 
-                <div class="welcome-decoration">
-                    <span class="decoration-circle"></span>
+            <div class="welcome-content" id="login-welcome-content">
+
+                <div class="welcome-decoration" id="loginDecoration">
+
+                    <span class="decoration-circle" id="loginDecorationCircle"></span>
+
                 </div>
 
-                <p class="welcome-tag">YOUR STUDENT LIFE, ORGANIZED</p>
 
-                <h1>
+                <p class="welcome-tag" id="loginWelcomeTag">
+                    YOUR STUDENT LIFE, ORGANIZED
+                </p>
+
+
+                <h1 id="loginWelcomeTitle">
                     Stay focused.<br>
                     Get things done.
                 </h1>
 
-                <p class="welcome-description">
+
+                <p class="welcome-description" id="loginWelcomeDescription">
                     Organize your assignments, manage your deadlines,
                     and make every study day count.
                 </p>
 
-                <div class="welcome-features">
 
-                    <div class="welcome-feature">
-                        <span>✓</span>
+                <div class="welcome-features" id="loginWelcomeFeatures">
+
+                    <div class="welcome-feature" id="login-feature-tasks">
+
+                        <span id="login-feature-tasks-icon">✓</span>
+
                         Manage your daily tasks
+
                     </div>
 
-                    <div class="welcome-feature">
-                        <span>✓</span>
+
+                    <div class="welcome-feature" id="login-feature-deadlines">
+
+                        <span id="login-feature-deadlines-icon">✓</span>
+
                         Never miss a deadline
+
                     </div>
 
-                    <div class="welcome-feature">
-                        <span>✓</span>
+
+                    <div class="welcome-feature" id="login-feature-progress">
+
+                        <span id="login-feature-progress-icon">✓</span>
+
                         Track your progress
+
                     </div>
 
                 </div>
 
             </div>
 
-            <p class="welcome-footer">
+
+            <p class="welcome-footer" id="loginWelcomeFooter">
                 Made for students, by students.
             </p>
 
@@ -74,34 +101,51 @@
 
 
         <!-- Right Login Section -->
-        <section class="auth-form-section">
+        <section class="auth-form-section" id="login-form-section">
 
-            <div class="auth-form-wrapper">
+            <div class="auth-form-wrapper" id="login-form-wrapper">
 
-                <div class="auth-mobile-logo">
-                    <div class="logo-icon">T</div>
-                    <h2>taskly<span>.</span></h2>
+
+                <!-- Mobile Logo -->
+                <div class="auth-mobile-logo" id="loginMobileLogo">
+
+                    <div class="logo-icon" id="login-mobile-logo-icon">T</div>
+
+                    <h2 id="login-mobile-logo-title">
+                        taskly<span id="login-mobile-logo-dot">.</span>
+                    </h2>
+
                 </div>
 
-                <div class="auth-heading">
 
-                    <p class="auth-small-title">WELCOME BACK</p>
+                <!-- Login Heading -->
+                <div class="auth-heading" id="login-heading-section">
 
-                    <h2>Sign in to Taskly</h2>
+                    <p class="auth-small-title" id="loginSmallTitle">
+                        WELCOME BACK
+                    </p>
 
-                    <p>
+                    <h2 id="loginHeading">
+                        Sign in to Taskly
+                    </h2>
+
+                    <p id="loginDescription">
                         Enter your details to access your account.
                     </p>
 
                 </div>
 
 
-                <form class="auth-form">
+                <!-- Login Form -->
+                <form class="auth-form" id="loginForm">
+
 
                     <!-- Email -->
-                    <div class="form-group">
+                    <div class="form-group" id="login-email-group">
 
-                        <label for="email">Email Address</label>
+                        <label for="email" id="login-email-label">
+                            Email Address
+                        </label>
 
                         <input
                             type="email"
@@ -116,9 +160,11 @@
 
 
                     <!-- Password -->
-                    <div class="form-group">
+                    <div class="form-group" id="login-password-group">
 
-                        <label for="password">Password</label>
+                        <label for="password" id="login-password-label">
+                            Password
+                        </label>
 
                         <input
                             type="password"
@@ -132,43 +178,82 @@
                     </div>
 
 
-                    <!-- Remember Me -->
-                    <div class="form-options">
+                    <!-- Remember Me and Forgot Password -->
+                    <div class="form-options" id="login-form-options">
 
-                        <label class="remember-label">
-                            <input type="checkbox" name="remember">
-                            <span>Remember me</span>
+                        <label class="remember-label" for="rememberMe" id="login-remember-label">
+
+                            <input
+                                type="checkbox"
+                                id="rememberMe"
+                                name="remember"
+                            >
+
+                            <span id="login-remember-text">Remember me</span>
+
                         </label>
 
-                        <a href="#" class="forgot-link">
+
+                        <a
+                            href="#"
+                            class="forgot-link"
+                            id="forgotPasswordLink"
+                        >
                             Forgot Password?
                         </a>
 
                     </div>
 
 
+                    <!-- Form Feedback -->
+                    <p
+                        id="loginMessage"
+                        class="auth-message"
+                        role="status"
+                        aria-live="polite"
+                    ></p>
+
+
                     <!-- Login Button -->
-                    <button type="submit" class="auth-submit">
+                    <button
+                        type="submit"
+                        class="auth-submit"
+                        id="loginButton"
+                    >
                         Sign In
-                        <span>→</span>
+                        <span id="login-button-arrow">→</span>
                     </button>
 
                 </form>
 
 
                 <!-- Register Link -->
-                <div class="auth-switch">
+                <div class="auth-switch" id="loginRegisterSwitch">
+
                     Don't have an account?
-                    <a href="register.html">Create an account</a>
+
+                    <a href="register.html" id="goToRegister">
+                        Create an account
+                    </a>
+
                 </div>
 
 
-                <!-- Terms -->
-                <p class="auth-terms">
+                <!-- Terms and Privacy -->
+                <p class="auth-terms" id="loginTerms">
+
                     By continuing, you agree to our
-                    <a href="#">Terms of Service</a>
+
+                    <a href="#" id="loginTermsLink">
+                        Terms of Service
+                    </a>
+
                     and
-                    <a href="#">Privacy Policy</a>.
+
+                    <a href="#" id="loginPrivacyLink">
+                        Privacy Policy
+                    </a>.
+
                 </p>
 
             </div>
@@ -176,6 +261,11 @@
         </section>
 
     </main>
+
+
+    <!-- JavaScript -->
+    <script src="theme.js"></script>
+    <script src="login.js"></script>
 
 </body>
 </html>
